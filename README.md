@@ -1,5 +1,7 @@
 # KapiPasta - Python 🐍
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [KapiPasta – Python na CappySoft.pl](https://cappysoft.pl/2026/11/29/kapipasta-python/)
+
 Aplikacja do nauki Pythona z grywalizacją i kapibarą Kapi. Wygląda jak IDE (w stylu PyCharm), ma 12 rozdziałów, 39 lekcji i 936 zadań (PL + EN), po 24 w każdej lekcji. Ostatnie trzy działy (programowanie obiektowe, testy i debugowanie, struktury danych i algorytmy) przygotowują do egzaminu zawodowego **INF.04**. Kod uczniów uruchamia się naprawdę, w przeglądarce, przez [Pyodide](https://pyodide.org).
 
 To statyczna strona: bez serwera, bez bazy i bez kroku budowania w przeglądarce. Wystarczy GitHub Pages.
