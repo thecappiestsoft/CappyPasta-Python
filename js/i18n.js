@@ -1,6 +1,6 @@
 const UI = {
 pl: {
-  app: 'KapiPasta - Python', tagline: 'Naucz się Pythona z kapibarą Kapi',
+  app: 'CappyPasta - Python', tagline: 'Naucz się Pythona z kapibarą Kapi',
   hello: 'Cześć, {name}!', yourName: 'Jak masz na imię?', namePh: 'np. Ola', classPh: 'np. 2B (opcjonalnie)', yourClass: 'Klasa',
   intro: 'Jestem Kapi <i class=cpy></i> i razem przejdziemy przez świat Pythona. Zdobywaj XP, odznaki i poziomy!',
   chooseStage: 'Wybierz etap nauki', chooseTheme: 'Wybierz świat', start: 'Zaczynamy! 🚀', teacherLink: '🧑‍🏫 Jestem nauczycielem',
@@ -78,7 +78,7 @@ pl: {
   hint_RecursionError: 'Rekurencja bez końca – brakuje warunku stopu?', hint_UnboundLocalError: 'Zmienna lokalna użyta przed nadaniem wartości – może potrzebujesz global albo parametru?', hint_FileNotFoundError: 'Nie ma takiego pliku.',
 },
 en: {
-  app: 'KapiPasta - Python', tagline: 'Learn Python with Kapi the capybara',
+  app: 'CappyPasta - Python', tagline: 'Learn Python with Kapi the capybara',
   hello: 'Hi, {name}!', yourName: "What's your name?", namePh: 'e.g. Alex', classPh: 'e.g. 7B (optional)', yourClass: 'Class',
   intro: "I'm Kapi <i class=cpy></i> and together we'll explore the world of Python. Earn XP, badges and levels!",
   chooseStage: 'Choose your stage', chooseTheme: 'Choose your world', start: "Let's go! 🚀", teacherLink: "🧑‍🏫 I'm a teacher",

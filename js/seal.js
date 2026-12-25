@@ -3,7 +3,7 @@
      quiz: ah = H(id|correct option)   fill: ansh = H(id|blank|answer)   bug: lh = H(id|line)
      x = obfuscated {why, a | ans | line, fix | sol} – unsealed only after answering (or "show solution").
    This is obfuscation, not encryption: the key is in the page (see README → Bezpieczeństwo). */
-const SEAL = 'KapiPasta-Python/seal#2026';   // must match tools/build.py
+const SEAL = 'CappyPasta-Python/seal#2026';   // must match tools/build.py
 function sealFnv(s) { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return h; }
 const sealH = s => sealFnv(SEAL + s).toString(16).padStart(8, '0') + sealFnv(s + SEAL).toString(16).padStart(8, '0');
 const sealNrm = s => (s || '').replace(/\s+/g, '').replace(/'/g, '"');

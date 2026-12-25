@@ -1,4 +1,4 @@
-# KapiPasta - Python – DWUJĘZYCZNE zadania dodatkowe (8/8/8): +2 na każdym poziomie w lekcjach działów 7–9.
+# CappyPasta - Python – DWUJĘZYCZNE zadania dodatkowe (8/8/8): +2 na każdym poziomie w lekcjach działów 7–9.
 # Bilingual extra tasks (+2 per level) for chapters 7–9. Helpers as in part5_poziom2i3.py.
 
 import importlib.util, os

@@ -1,4 +1,4 @@
-/* ================= KapiPasta - Python ================= */
+/* ================= CappyPasta - Python ================= */
 const LS = 'pykapi-v1', LST = 'pykapi-teacher-v1';
 const DEF = { onboarded: false, name: '', cls: '', stage: 1, theme: 'rpg', mode: null, lang: 'pl', sound: true, ide: 'pycharm', gcfg: null, unl: [],
   xp: 0, done: {}, stars: {}, time: {}, away: { n: 0, sec: 0 }, awayL: {}, awayT: {}, appMs: 0, clip: {}, clipA: { c: 0, p: 0 }, rc: {}, rcA: 0, proofs: {}, seenAwayInfo: false, badges: {}, streak: { last: '', n: 0 }, today: { d: '', xp: 0 }, combo: 0, bestCombo: 0, codeRuns: 0, sbRuns: 0, drafts: {}, created: 0, lastSeen: 0 };
@@ -33,7 +33,7 @@ const unlockedByTeacher = ci => ci > 0 && (S.unl || []).includes(course()[ci].id
 const LVT = k => 50 * k * (k + 1);
 function levelOf(xp) { let l = 0; while (xp >= LVT(l + 1)) l++; return { lv: l + 1, cur: xp - LVT(l), need: LVT(l + 1) - LVT(l) }; }
 const lvTitle = lv => W().lv[Math.min(lv - 1, 9)];
-/* ===== grading (scale 1–6, as in the other KapiPasta apps) =====
+/* ===== grading (scale 1–6, as in the other CappyPasta apps) =====
    th = minimum % of tasks for grades 2, 3, 4, 5, 6   (default 30 / 50 / 75 / 90 / 100)
    rv = points for a task solved after viewing the solution: 0, 0.5 (default) or 1
    Half stars show the grade: ½★ = 1, ★ = 2, ★½ = 3, ★★ = 4, ★★½ = 5, ★★★ = 6.
@@ -293,13 +293,13 @@ function render() {
 function renderMain() { stopAllScenes(); const m = document.querySelector('.editor-scroll'); if (!m) return render(); const sc = m.scrollTop; m.innerHTML = mainView(); m.scrollTop = sc; afterRender(); const t = document.querySelector('.tabs'); if (t) t.outerHTML = tabsHtml(); const tr2 = document.getElementById('proj'); if (tr2) tr2.innerHTML = treeHtml(); const sb = document.querySelector('.statusbar'); if (sb) sb.outerHTML = statusHtml(); }
 function frame(inner) {
   const lv = levelOf(S.xp); const C = course();
-  const projName = V.view === 'lesson' ? chName(C[V.ci]) : 'KapiPasta';
+  const projName = V.view === 'lesson' ? chName(C[V.ci]) : 'CappyPasta';
   return `<div id="ide">
 <header class="toolbar">
  <button class="tb-btn menu-btn" data-act="drawer" aria-label="menu">☰</button>
- <button class="tb-logo" data-act="go" data-a="welcome"><img class="lg" src="${(document.querySelector('link[rel=icon]') || {}).href || 'icon.svg'}" alt=""><span>KapiPasta - Python</span></button>
+ <button class="tb-logo" data-act="go" data-a="welcome"><img class="lg" src="${(document.querySelector('link[rel=icon]') || {}).href || 'icon.svg'}" alt=""><span>CappyPasta - Python</span></button>
  <button class="tb-proj" data-act="go" data-a="welcome">📁 ${esc(projName)} ▾</button>
- ${S.ide === 'vscode' ? `<div class="menubar desk-only">${tr('vscMenu').map(m => `<span>${m}</span>`).join('')}</div><div class="cmdcenter desk-only">🔍 ${esc(projName === 'KapiPasta' ? 'KapiPasta - Python' : projName)}</div>` : ''}
+ ${S.ide === 'vscode' ? `<div class="menubar desk-only">${tr('vscMenu').map(m => `<span>${m}</span>`).join('')}</div><div class="cmdcenter desk-only">🔍 ${esc(projName === 'CappyPasta' ? 'CappyPasta - Python' : projName)}</div>` : ''}
  <span class="tb-sp"></span>
  ${S.onboarded ? `<button class="tb-btn tb-run" data-act="runcur" title="Run">▶</button>` : ''}
  <div class="seg" role="group" aria-label="language"><button class="${S.lang === 'pl' ? 'on' : ''}" data-act="lang" data-a="pl">PL</button><button class="${S.lang === 'en' ? 'on' : ''}" data-act="lang" data-a="en">EN</button></div>
@@ -350,7 +350,7 @@ function tabsHtml() {
 }
 function treeHtml() {
   const C = course();
-  let h = `<div class="pane-title"><span>Project</span><span class="chip">${tr('st' + S.stage)}</span></div><ul class="tree"><li class="open"><div data-act="go" data-a="welcome"><span class="tw">▶</span>📂 <span class="nm"><b>KapiPasta</b> <span class="muted">~/python</span></span></div><ul>`;
+  let h = `<div class="pane-title"><span>Project</span><span class="chip">${tr('st' + S.stage)}</span></div><ul class="tree"><li class="open"><div data-act="go" data-a="welcome"><span class="tw">▶</span>📂 <span class="nm"><b>CappyPasta</b> <span class="muted">~/python</span></span></div><ul>`;
   C.forEach((ch, ci) => {
     const p = chapProg(ch), ul = unlocked(ci), open = V.open[ch.id];
     h += `<li class="${open ? 'open' : ''} ${ul ? '' : 'lock'}"><div data-act="${ul ? 'fold' : 'locked'}" data-a="${ch.id}"><span class="tw">▶</span>${ul ? ch.icon[S.theme] : '🔒'} <span class="nm">${String(ci + 1).padStart(2, '0')}_${esc(chName(ch))}</span><span class="pct">${Math.round(p.p * 100)}%</span>${gradeChip(gradeOf(S.done, chapTasks(ch), true))}</div>`;
@@ -415,7 +415,7 @@ ${next ? `<div class="row-btns"><button class="btn pri" data-act="lesson" data-a
  <button class="qk" data-act="go" data-a="teacher"><span class="e">🧑‍🏫</span><span><b>${tr('teacher')}</b><small>${tr('teacherD')}</small></span></button>
 </div>
 <div><h2>📁 ${W().ch}</h2><div class="projlist">${C.map((ch, ci) => { const p = chapProg(ch), ul = unlocked(ci);
-  return `<button class="proj ${ul ? '' : 'lk'}" data-act="${ul ? 'opench' : 'locked'}" data-a="${ci}"><span class="pi" style="background:${cols[ci]}">${ul ? ch.icon[S.theme] : '🔒'}</span><span style="flex:1;min-width:0"><span class="pn">${W().ch} ${ci + 1}: ${esc(chName(ch))}</span><br><span class="pp">~/KapiPasta/${String(ci + 1).padStart(2, '0')}_${ch.id} · ${esc(ch.topic)}</span></span><span class="pb"><span class="pbar"><i style="width:${Math.round(p.p * 100)}%"></i></span><small class="muted">${p.d}/${p.n}</small></span>${(() => { const g = gradeOf(S.done, chapTasks(ch), true); return g && g.started ? `<span class="pg">${starsHtml(g)}${gradeChip(g)}</span>` : ''; })()}</button>`; }).join('')}</div></div></div>`;
+  return `<button class="proj ${ul ? '' : 'lk'}" data-act="${ul ? 'opench' : 'locked'}" data-a="${ci}"><span class="pi" style="background:${cols[ci]}">${ul ? ch.icon[S.theme] : '🔒'}</span><span style="flex:1;min-width:0"><span class="pn">${W().ch} ${ci + 1}: ${esc(chName(ch))}</span><br><span class="pp">~/CappyPasta/${String(ci + 1).padStart(2, '0')}_${ch.id} · ${esc(ch.topic)}</span></span><span class="pb"><span class="pbar"><i style="width:${Math.round(p.p * 100)}%"></i></span><small class="muted">${p.d}/${p.n}</small></span>${(() => { const g = gradeOf(S.done, chapTasks(ch), true); return g && g.started ? `<span class="pg">${starsHtml(g)}${gradeChip(g)}</span>` : ''; })()}</button>`; }).join('')}</div></div></div>`;
 }
 
 /* ===== lesson ===== */
@@ -754,7 +754,7 @@ setInterval(() => {
   const e = document.getElementById('tt'); if (!e || !TT.id || !TT.start) return;
   e.textContent = '⏱ ' + fmtTime((S.time[TT.id] || 0) + (Date.now() - TT.start) / 1000);
 }, 1000);
-/* whole-app counters (same rules as in the other KapiPastas):
+/* whole-app counters (same rules as in the other CappyPastas):
    - active time in the app: tab visible, window focused, some input in the last 5 min
    - every exit (other tab, other window, minimised) counts AT ONCE, however short; its length is added on return
    - after every return Kapi says that the exit was recorded (in a task: also how many exits during this task) */
@@ -1010,7 +1010,7 @@ async function saveFile(filename, data, mime = 'text/plain') {
 function fileName() { return `kapipasta-${(S.name || 'uczen').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\w-]+/g, '_')}${S.cls ? '-' + S.cls.replace(/[^\w-]+/g, '') : ''}-${todayStr()}.txt`; }
 async function progressModal() {
   const code = await encodeProgress(payload());
-  const fileTxt = `# KapiPasta - Python – ${S.lang === 'en' ? 'student progress (encoded file, do not edit)' : 'postęp ucznia (plik zakodowany, nie edytuj)'}\n# ${S.name}${S.cls ? ' / ' + S.cls : ''} · ${new Date().toLocaleString()}\n${code.match(/.{1,76}/g).join('\n')}\n`;
+  const fileTxt = `# CappyPasta - Python – ${S.lang === 'en' ? 'student progress (encoded file, do not edit)' : 'postęp ucznia (plik zakodowany, nie edytuj)'}\n# ${S.name}${S.cls ? ' / ' + S.cls : ''} · ${new Date().toLocaleString()}\n${code.match(/.{1,76}/g).join('\n')}\n`;
   window._PF = fileTxt;
   modal(`<div class="mh">💾 ${tr('progress')}<button class="btn sm ghost" data-act="close">✕</button></div><div class="mb">
 <h3>📤 ${tr('expTitle')}</h3><p class="muted">${tr('expDesc')}</p>

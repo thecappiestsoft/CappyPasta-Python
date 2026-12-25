@@ -1,4 +1,4 @@
-# KapiPasta - Python – DWUJĘZYCZNE zadania poziomu 2 i 3 (po 3 + 3 w każdej lekcji).
+# CappyPasta - Python – DWUJĘZYCZNE zadania poziomu 2 i 3 (po 3 + 3 w każdej lekcji).
 # Bilingual tasks: every text field may be a tuple ('polski', 'English').
 # Testy z o='@' – oczekiwany wynik jest liczony z rozwiązania wzorcowego (osobno dla PL i EN).
 # Po zmianach uruchom: python3 tools/build.py

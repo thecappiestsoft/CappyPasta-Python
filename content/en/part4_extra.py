@@ -1,4 +1,4 @@
-# KapiPasta - Python: English overrides for content/pl/part4_dodatkowe.py (same lessons, same order).
+# CappyPasta - Python: English overrides for content/pl/part4_dodatkowe.py (same lessons, same order).
 # After editing run: python3 tools/build.py
 
 EXTRA = {}

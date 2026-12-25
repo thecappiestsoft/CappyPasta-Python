@@ -1,4 +1,4 @@
-# Treść kursu KapiPasta - Python (PL) – DODATKOWE zadania, dopisywane NA KOŃCU lekcji.
+# Treść kursu CappyPasta - Python (PL) – DODATKOWE zadania, dopisywane NA KOŃCU lekcji.
 # Klucz = id lekcji. Kolejność ma znaczenie (postęp uczniów jest przypisany do pozycji).
 # Po zmianach uruchom: python3 tools/build.py
 

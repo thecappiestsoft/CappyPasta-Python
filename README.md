@@ -1,6 +1,6 @@
-# KapiPasta - Python 🐍
+# CappyPasta - Python 🐍
 
-🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [KapiPasta – Python na CappySoft.pl](https://cappysoft.pl/2026/11/29/kapipasta-python/)
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPasta – Python na CappySoft.pl](https://cappysoft.pl/2026/11/29/kapipasta-python/)
 
 Aplikacja do nauki Pythona z grywalizacją i kapibarą Kapi. Wygląda jak IDE (w stylu PyCharm), ma 12 rozdziałów, 39 lekcji i 936 zadań (PL + EN), po 24 w każdej lekcji. Ostatnie trzy działy (programowanie obiektowe, testy i debugowanie, struktury danych i algorytmy) przygotowują do egzaminu zawodowego **INF.04**. Kod uczniów uruchamia się naprawdę, w przeglądarce, przez [Pyodide](https://pyodide.org).
 
@@ -40,7 +40,7 @@ content/
 docs/KONTEKST.md            ← opis architektury i decyzji projektowych (dla developerów i asystentów AI)
 tools/
   build.py                  ← sprawdza CAŁĄ treść (uruchamia każdy przykład i rozwiązanie) i generuje js/data/course.js
-  bundle.py                 ← skleja wszystko w jeden plik dist/kapipasta.html (opcjonalnie)
+  bundle.py                 ← skleja wszystko w jeden plik dist/cappypasta.html (opcjonalnie)
   devserver.py              ← serwer deweloperski: uruchamia kod lokalnym python3 zamiast Pyodide
 .github/workflows/verify.yml ← CI: przy każdym pushu sprawdza treść kursu
 ```
@@ -158,7 +158,7 @@ Kolejny język: dodaj `content/<kod>/`, rozszerz `tools/build.py` (słownik `CHS
 
 Liczona w `gradeOf()` w `js/app.js` dla lekcji, rozdziału i całego kursu, zawsze z zadań etapu ucznia.
 
-Skala jest taka sama jak w KapiPasta-Django: ocena wynika wyłącznie z procentu punktów, a 6 to próg 100%.
+Skala jest taka sama jak w CappyPasta-Django: ocena wynika wyłącznie z procentu punktów, a 6 to próg 100%.
 
 **Ustawienia** (Panel nauczyciela → ⚙️ Oceny i odblokowanie działów):
 

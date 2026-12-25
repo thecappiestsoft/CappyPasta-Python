@@ -1,4 +1,4 @@
-# Treść kursu KapiPasta - Python (PL). Format opisany w README.md -> "Edycja treści".
+# Treść kursu CappyPasta - Python (PL). Format opisany w README.md -> "Edycja treści".
 # Po zmianach uruchom: python3 tools/build.py
 
 CH = []

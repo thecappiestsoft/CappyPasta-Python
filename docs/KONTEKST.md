@@ -1,10 +1,10 @@
-# KapiPasta - Python – kontekst projektu
+# CappyPasta - Python – kontekst projektu
 
 Krótki opis „dlaczego tak, a nie inaczej” dla developerów i asystentów AI, którzy będą rozwijać aplikację. Instrukcja edycji treści jest w [README.md](../README.md).
 
 ## Cel
 
-Gamifikowana aplikacja do nauki Pythona dla uczniów szkół średnich, przygotowująca też do egzaminu zawodowego **INF.04** (projektowanie, programowanie i testowanie aplikacji). Siostrzany projekt: KapiPasta-Django (nauka Django). Część rozwiązań – skala ocen, kod klasy, panel nauczyciela, efekty kształcenia – jest celowo wspólna, żeby nauczyciel korzystał z obu aplikacji tak samo.
+Gamifikowana aplikacja do nauki Pythona dla uczniów szkół średnich, przygotowująca też do egzaminu zawodowego **INF.04** (projektowanie, programowanie i testowanie aplikacji). Siostrzany projekt: CappyPasta-Django (nauka Django). Część rozwiązań – skala ocen, kod klasy, panel nauczyciela, efekty kształcenia – jest celowo wspólna, żeby nauczyciel korzystał z obu aplikacji tak samo.
 
 ## Najważniejsze decyzje
 
@@ -17,7 +17,7 @@ Gamifikowana aplikacja do nauki Pythona dla uczniów szkół średnich, przygoto
 | `build.py` uruchamia każde zadanie w obu językach | żadna odpowiedź w quizie nie może być błędna; CI pilnuje, że `js/data/course.js` jest aktualny i deterministyczny (`random.seed(2026)`) |
 | Odpowiedzi zapieczętowane (`SEAL`, FNV-1a, XOR) | uczeń nie znajdzie odpowiedzi w źródle strony jednym Ctrl+F; to tylko utrudnienie, nie kryptografia |
 | 8 / 8 / 8 zadań w lekcji | Odkrywca 8, Praktyk 16, Mistrz 24 – proste przeliczanie na oceny |
-| Ocena = tylko % punktów (6 = 100%) | jak w KapiPasta-Django; „bezbłędność” to osobny znak (kapibara w biretce), nie warunek oceny |
+| Ocena = tylko % punktów (6 = 100%) | jak w CappyPasta-Django; „bezbłędność” to osobny znak (kapibara w biretce), nie warunek oceny |
 | Brak quizów „jaki błąd zgłosi kod?” | wymóg nauczyciela: INF.04 sprawdza umiejętność, a nie pamięć nazw wyjątków → zadania „znajdź błąd” |
 | Kod klasy zamiast konta nauczyciela | nie ma serwera; kod `KAPI-…` (lub link `#unlock-kapi-…`) niesie maskę działów i progi z sumą kontrolną |
 | Plik postępu z kodem rozwiązań (`proof`) | nauczyciel może ponownie uruchomić kod ucznia (🛡️ weryfikacja) i wykryć ręcznie podrobiony postęp |
@@ -30,7 +30,7 @@ Gamifikowana aplikacja do nauki Pythona dla uczniów szkół średnich, przygoto
 - `js/scenes.js` – SVG kapibary (nakrycie głowy zależy od motywu: rycerski hełm / skafander / pomarańcza) i sceny przykładów.
 - `js/seal.js` – `unseal`, `isQuizRight`, `isBlankRight`, `isLineRight`.
 - `tools/build.py` – ładowanie, weryfikacja, pieczętowanie, zapis `js/data/course.js`.
-- `tools/bundle.py` – jeden plik HTML (`dist/kapipasta.html`), np. do udostępnienia offline.
+- `tools/bundle.py` – jeden plik HTML (`dist/cappypasta.html`), np. do udostępnienia offline.
 - `tools/devserver.py` – serwer na 127.0.0.1 z `POST /run` dla `?kd=local`.
 
 ## Efekty kształcenia (panel nauczyciela)
@@ -56,6 +56,6 @@ Mapowanie jest w `OUTCOMES` w `js/teacher.js`. Nowy dział trzeba tam dopisać.
 - ID rozdziałów i lekcji oraz **kolejność zadań** w lekcji (ID zadania = `idLekcji-indeks`). Nowe zadania dopisuj na końcu.
 - Kolejność rozdziałów – maska w kodzie klasy to bity według pozycji rozdziału.
 
-## Z KapiPasta-Django świadomie NIE przeniesiono
+## Z CappyPasta-Django świadomie NIE przeniesiono
 
 Postman, podgląd bazy danych, DevTools, panel admina i terminal `manage.py` (specyficzne dla Django), a także dodatkowe motywy (zostały trzy: rpg / space / neutral).

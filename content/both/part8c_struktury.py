@@ -1,4 +1,4 @@
-# KapiPasta - Python – dział 12 (INF.04): Struktury danych i algorytmy. Dwujęzyczny (CH2).
+# CappyPasta - Python – dział 12 (INF.04): Struktury danych i algorytmy. Dwujęzyczny (CH2).
 # Chapter 12 (INF.04): Data structures and algorithms. Bilingual – every text may be ('polski', 'English').
 
 import importlib.util, os

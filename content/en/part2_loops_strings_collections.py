@@ -1,4 +1,4 @@
-# KapiPasta - Python: English overrides merged onto content/pl (same order of examples/tasks).
+# CappyPasta - Python: English overrides merged onto content/pl (same order of examples/tasks).
 # After editing run: python3 tools/build.py
 
 CHAPTERS = {

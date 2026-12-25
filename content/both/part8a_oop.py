@@ -1,4 +1,4 @@
-# KapiPasta - Python – dział 10 (INF.04): Programowanie obiektowe. Dwujęzyczny (CH2).
+# CappyPasta - Python – dział 10 (INF.04): Programowanie obiektowe. Dwujęzyczny (CH2).
 # Chapter 10 (INF.04): Object-oriented programming. Bilingual – every text may be ('polski', 'English').
 
 import importlib.util, os

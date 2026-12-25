@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""KapiPasta - Python – local dev server.
+"""CappyPasta - Python – local dev server.
 
 Serves the app and runs student code with the LOCAL python3 (no Pyodide download),
 using exactly the same python/runner.py as the browser and tools/build.py.
@@ -53,7 +53,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 if __name__ == '__main__':
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 8000
     srv = http.server.ThreadingHTTPServer(('127.0.0.1', port), Handler)
-    print(f'KapiPasta dev server: http://localhost:{port}/?kd=local  (Ctrl+C to stop)')
+    print(f'CappyPasta dev server: http://localhost:{port}/?kd=local  (Ctrl+C to stop)')
     try:
         srv.serve_forever()
     except KeyboardInterrupt:

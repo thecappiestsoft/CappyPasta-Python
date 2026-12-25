@@ -1,4 +1,4 @@
-# KapiPasta - Python – DWUJĘZYCZNE zadania dodatkowe (8/8/8): +2 na każdym poziomie w lekcjach działów 1–6.
+# CappyPasta - Python – DWUJĘZYCZNE zadania dodatkowe (8/8/8): +2 na każdym poziomie w lekcjach działów 1–6.
 # Bilingual extra tasks (+2 per level) for chapters 1–6. Helpers as in part5_poziom2i3.py.
 # Po zmianach uruchom: python3 tools/build.py
 
@@ -11,7 +11,7 @@ EXTRA2 = {}
 
 # ---------------- 1. Start ----------------
 EXTRA2['print'] = [
- Q(1, 'print("Kapi")\nprint("Pasta")', ['Kapi\nPasta', 'Kapi Pasta', 'KapiPasta', 'Pasta\nKapi'], ('Każdy print zaczyna nową linię.', 'Each print starts a new line.')),
+ Q(1, 'print("Kapi")\nprint("Pasta")', ['Kapi\nPasta', 'Kapi Pasta', 'CappyPasta', 'Pasta\nKapi'], ('Każdy print zaczyna nową linię.', 'Each print starts a new line.')),
  F(1, ('Uzupełnij, aby powstał komentarz (Python ma go pominąć).', 'Fill in to make a comment (Python must skip it).'), '___ note for humans\nprint("OK")', [['#']], ('Komentarz zaczyna się znakiem #.', 'A comment starts with #.'), expect='OK'),
  Q(2, 'print("A", end="")\nprint("B", end="")\nprint("C")', ['ABC', 'A\nB\nC', 'A B C', 'AB\nC'], ('end="" sprawia, że kolejne print piszą w tej samej linii.', 'end="" keeps the following prints on the same line.')),
  C(2, ('Wypisz w <b>jednej</b> linii, jednym print: <code>Kapi;3;True</code> (użyj sep).', 'Print on <b>one</b> line with one print: <code>Kapi;3;True</code> (use sep).'),

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build & verify KapiPasta - Python course content.
+"""Build & verify CappyPasta - Python course content.
 
 Sources
   content/pl/*.py    full Polish course (CH = [...]) and extra tasks (EXTRA = {lesson_id: [...]})
@@ -22,7 +22,7 @@ sys.setrecursionlimit(3000)
 from runner import _run
 
 LEVELS = [8, 8, 8]          # tasks per lesson on level 1 / 2 / 3 (Odkrywca 8, Praktyk 16, Mistrz 24)
-SEAL = 'KapiPasta-Python/seal#2026'   # must match js/seal.js
+SEAL = 'CappyPasta-Python/seal#2026'   # must match js/seal.js
 ONLY = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--only=')), None)
 
 

@@ -1,4 +1,4 @@
-# KapiPasta - Python – dział 11 (INF.04): Testy i debugowanie. Dwujęzyczny (CH2).
+# CappyPasta - Python – dział 11 (INF.04): Testy i debugowanie. Dwujęzyczny (CH2).
 # Chapter 11 (INF.04): Testing and debugging. Bilingual – every text may be ('polski', 'English').
 
 import importlib.util, os

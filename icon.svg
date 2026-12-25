@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- KapiPasta - Python: Kapi the capybara in front of a blue snake with yellow stripes, coiled into a capital P (original drawing) -->
+  <!-- CappyPasta - Python: Kapi the capybara in front of a blue snake with yellow stripes, coiled into a capital P (original drawing) -->
   <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3f4dc"/><stop offset="1" stop-color="#b7e0c0"/></linearGradient></defs>
   <rect width="64" height="64" rx="15" fill="url(#bg)"/>
   <path id="s" d="M14 57 L14 17 Q14 9 22 9 L36 9 C51 9 51 34 36 34 L27 34" fill="none" stroke="#3776AB" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
