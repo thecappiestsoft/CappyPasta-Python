@@ -204,6 +204,12 @@ W tym samym oknie nauczyciel zaznacza **odblokowane działy** i opcjonalnie doł
 - **PIN nauczyciela**: min. 6 cyfr, zapisany jako PBKDF2-SHA256 (250 000 iteracji, losowa sól). Po 5 błędnych próbach panel blokuje się na chwilę.
 - ⚠️ Nie zmieniaj `SALT` ani formatu `payload()` w `js/app.js`, bo stare pliki uczniów przestaną się wczytywać. Nowe pola dodawaj tak, żeby stare pliki nadal działały.
 
+## Program na Windows, macOS i Linux
+
+Gotowe wersje, które działają bez internetu i przeglądarki, są w [wydaniach](https://github.com/thecappiestsoft/CappyPasta-Python/releases/latest). Nie mają płatnego podpisu, więc przy pierwszym uruchomieniu system pokaże ostrzeżenie.
+
+Buduje je GitHub Actions z folderu [`desktop/`](desktop): podnieś wersję w `desktop/package.json`, scal zmianę i dodaj tag z tym samym numerem, np. `v1.0.1`. Paczki trafią do szkicu wydania.
+
 ## Licencja
 
 MIT – zob. plik [LICENSE](LICENSE). © 2026 CappySoft.pl
