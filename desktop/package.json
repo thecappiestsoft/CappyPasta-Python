@@ -1,7 +1,7 @@
 {
   "name": "cappypasta-python",
   "productName": "CappyPasta-Python",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Nauka Pythona w przeglądarce z kapibarą Kapi: 12 rozdziałów, 936 zadań, prawdziwy Python i przygotowanie do INF.04. Za darmo.",
   "main": "main.js",
